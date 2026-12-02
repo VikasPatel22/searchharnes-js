@@ -1,6 +1,6 @@
 # searchharnes
 
-[![npm version](https://img.shields.io/npm/v/searchharnes.svg)](https://www.npmjs.com/package/searchharnes)
+[![Version](https://img.shields.io/badge/version-v0.1.0-3178C6.svg)](https://github.com/VikasPatel22/searchharnes-js)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](#)
 
@@ -13,7 +13,12 @@ Subscription-free web search, fast HTML-to-Markdown scraper, concurrent domain c
 ## Installation
 
 ```bash
-npm install searchharnes
+# Install directly from GitHub (auto-compiles ESM + CJS)
+npm install github:VikasPatel22/searchharnes-js
+
+# Or clone to inspect, customize, and run tests
+git clone https://github.com/VikasPatel22/searchharnes-js.git
+cd searchharnes-js && npm install && npm test
 ```
 
 ---
